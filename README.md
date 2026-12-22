@@ -26,7 +26,6 @@
 
 > **社交平台**
 
-  <a href="https://x.com/zhzhcat" target="_blank"><img src="https://img.shields.io/badge/Twitter-@栀栀-000000?logo=x" alt="Twitter"/></a>
   <a href="https://t.me/zhizhicat" target="_blank"><img src="https://img.shields.io/badge/telegram-@栀栀-000000?logo=telegram" alt="telegram"/></a>
   <a href="https://space.bilibili.com/3707038903306320" target="_blank"><img src="https://img.shields.io/badge/bilibili-@栀栀不摸鱼-000000?logo=bilibili" alt="B站"/></a>
   <a href="https://github.com/zhizhicat" target="_blank"><img src="https://img.shields.io/badge/GitHub-@栀栀-000000.svg?logo=GitHub" alt="GitHub"></a>
